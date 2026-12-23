@@ -2,7 +2,7 @@
 
 # Hi, I'm LukeYuan 👋
 
-**AI efficiency explorer · Android builder · Java Backend & Frontend Developer**
+**后端开发工程师 · AI efficiency explorer · Android builder**
 
 用 AI 把重复工作变成流程，把想法做成能用的产品。
 

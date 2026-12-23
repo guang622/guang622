@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** | [简体中文](README.zh-CN.md)
+
 # Hi, I'm LukeYuan 👋
 
 **Backend Development Engineer · AI Efficiency Explorer · Android Builder**
@@ -38,10 +40,3 @@ Turning repetitive work into workflows with AI, and ideas into products people c
 - Iterating on Wardrobe, a local-first wardrobe manager
 - Hiking on weekends, chasing rime ice in the mountains 🏔️
 
----
-
-<div align="center">
-
-*Build small, ship real, keep it local-first.*
-
-</div>
